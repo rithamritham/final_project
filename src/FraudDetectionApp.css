@@ -1,4 +1,3 @@
-/* ==================== BASE & RESET ==================== */
 * {
   margin: 0;
   padding: 0;
@@ -22,7 +21,6 @@ body {
   background-color: #f8fafc;
 }
 
-/* ==================== HEADER ==================== */
 .app-header {
   background: linear-gradient(to right, #1e293b, #0f172a);
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -73,7 +71,6 @@ body {
   color: #cbd5e1;
 }
 
-/* Stream Button & Live Indicator */
 .header-actions {
   display: flex;
   align-items: center;
@@ -136,7 +133,6 @@ body {
   color: #15803d;
 }
 
-/* ==================== NAVIGATION ==================== */
 .app-nav {
   background-color: white;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
@@ -186,12 +182,10 @@ body {
   border-radius: 4px 4px 0 0;
 }
 
-/* ==================== MAIN CONTENT ==================== */
 .main-content {
   padding: 32px 0;
 }
 
-/* ==================== DASHBOARD STATS ==================== */
 .dashboard-container {
   display: flex;
   flex-direction: column;
@@ -218,7 +212,6 @@ body {
   transform: translateY(-2px);
 }
 
-/* Color-coded borders for stat cards */
 .stat-card-border {
   height: 8px;
 }
@@ -251,7 +244,6 @@ body {
   position: relative;
 }
 
-/* Icon boxes with gradient backgrounds */
 .stat-icon-box {
   position: relative;
   padding: 12px;
@@ -286,7 +278,6 @@ body {
   z-index: 1;
 }
 
-/* Emoji overlay on stat icons */
 .stat-emoji {
   position: absolute;
   font-size: 24px;
@@ -322,7 +313,6 @@ body {
   margin-top: 4px;
 }
 
-/* ==================== HIGH RISK ALERTS PANEL ==================== */
 .high-risk-panel {
   background-color: white;
   border-radius: 12px;
@@ -398,7 +388,6 @@ body {
   color: #1e293b;
 }
 
-/* Risk level tags with animations */
 .critical-tag {
   padding: 4px 10px;
   font-size: 12px;
@@ -467,7 +456,6 @@ body {
   color: #64748b;
 }
 
-/* ==================== ALERT MANAGEMENT ==================== */
 .alerts-layout {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -480,7 +468,6 @@ body {
   gap: 16px;
 }
 
-/* Search & Filter Panel */
 .search-filter-panel {
   background-color: white;
   border-radius: 12px;
@@ -560,7 +547,6 @@ body {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* Alert Cards List */
 .alerts-list {
   display: flex;
   flex-direction: column;
@@ -579,7 +565,6 @@ body {
   overflow: hidden;
 }
 
-/* Left border accent appears on hover */
 .alert-card::before {
   content: '';
   position: absolute;
@@ -624,7 +609,6 @@ body {
   flex-wrap: wrap;
 }
 
-/* Risk level badges */
 .risk-badge {
   padding: 6px 12px;
   border-radius: 8px;
@@ -656,7 +640,6 @@ body {
   box-shadow: 0 2px 6px rgba(22, 163, 74, 0.4);
 }
 
-/* Fraud indicators count badge with glow effect */
 .fraud-indicators-badge {
   padding: 4px 12px;
   background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
@@ -720,7 +703,6 @@ body {
   font-size: 14px;
 }
 
-/* ==================== ALERT DETAILS SIDEBAR ==================== */
 .alerts-sidebar {
   position: sticky;
   top: 24px;
@@ -764,7 +746,6 @@ body {
   color: #64748b;
 }
 
-/* Detail Panel */
 .detail-panel {
   background-color: white;
   border-radius: 12px;
@@ -814,7 +795,6 @@ body {
   display: inline-block;
 }
 
-/* AI Risk Assessment Box */
 .ai-assessment {
   border-radius: 12px;
   border: 2px solid;
@@ -880,7 +860,6 @@ body {
   white-space: pre-line;
 }
 
-/* Score Analysis Panel */
 .score-panel {
   background-color: #f8fafc;
   border-radius: 12px;
@@ -965,7 +944,6 @@ body {
   font-weight: 500;
 }
 
-/* Score Metrics Grid */
 .score-metrics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -997,7 +975,6 @@ body {
   font-weight: 700;
 }
 
-/* ==================== FRAUD INDICATORS SECTION ==================== */
 .indicators-section {
   display: flex;
   flex-direction: column;
@@ -1157,7 +1134,6 @@ body {
   transform: rotate(180deg);
 }
 
-/* Expandable Explanation Section */
 .indicator-explanation {
   padding: 0 16px 16px;
 }
@@ -1216,7 +1192,6 @@ body {
   color: #15803d;
 }
 
-/* ==================== TRANSACTION DETAILS ==================== */
 .transaction-details {
   display: flex;
   flex-direction: column;
@@ -1270,7 +1245,6 @@ body {
   font-size: 16px;
 }
 
-/* ==================== MODEL CONTRIBUTIONS ==================== */
 .contributions-section {
   display: flex;
   flex-direction: column;
@@ -1322,7 +1296,6 @@ body {
   box-shadow: 0 1px 3px rgba(59, 130, 246, 0.4);
 }
 
-/* ==================== ACTION SECTION ==================== */
 .action-section {
   padding-top: 16px;
   border-top: 2px solid #e2e8f0;
@@ -1405,7 +1378,6 @@ body {
   height: 16px;
 }
 
-/* ==================== STATUS PANEL (REVIEWED ALERTS) ==================== */
 .status-panel {
   background-color: #f8fafc;
   border-radius: 12px;
@@ -1470,7 +1442,6 @@ body {
   font-weight: 500;
 }
 
-/* ==================== TRANSACTION STREAM TAB ==================== */
 .stream-container {
   display: flex;
   flex-direction: column;
@@ -1664,7 +1635,6 @@ body {
   color: #64748b;
 }
 
-/* Info Cards Grid */
 .info-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -1765,7 +1735,6 @@ body {
   font-weight: 600;
 }
 
-/* ==================== RESPONSIVE DESIGN ==================== */
 @media (max-width: 1024px) {
   .alerts-layout {
     grid-template-columns: 1fr;
@@ -1805,7 +1774,6 @@ body {
   }
 }
 
-/* Dashboard Actions */
 .dashboard-actions {
   display: flex;
   justify-content: flex-end;
@@ -1852,4 +1820,3 @@ body {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
-
